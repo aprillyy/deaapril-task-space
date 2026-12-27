@@ -137,7 +137,7 @@ with st.sidebar:
 # HEADER
 st.markdown("""
 <div class="hero">
-    <h1>Deapril Task Space ✨</h1>
+    <h1>Aprilly Workspace ✨</h1>
     <p>Organize your tasks, manage your deadlines, achieve your dreams.</p>
 </div>
 """, unsafe_allow_html=True)
