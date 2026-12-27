@@ -111,7 +111,7 @@ h1, h2, h3 {
 
 # SIDEBAR
 with st.sidebar:
-    st.markdown("# 🌷 DEAPRIL")
+    st.markdown("# 🌷 D-APRIL")
     st.caption("My Personal Academic Planner")
     st.divider()
 
