@@ -5,7 +5,7 @@ from pathlib import Path
 from datetime import date, datetime
 
 st.set_page_config(
-    page_title="Deapril Task Space",
+    page_title="Aprilly Workspace",
     page_icon="🌷",
     layout="wide"
 )
